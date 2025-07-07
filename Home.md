@@ -1,24 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>My Home Page</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background-color: #f5f5f5;
-    }
-    header {
-      background: #333;
-      color: white;
-      padding: 20px;
-    }
-    section {
-      margin: 40px;
-    }
-  </style>
-</head>
+
 <body>
   <header>
     <h1>Welcome to My Website</h1>
